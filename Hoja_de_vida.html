@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Vida - Andy Paul Garcia Baque</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f0f0f0;
+      color: #000;
+    }
+
+    header {
+      background-color: #3399ff;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .contenedor {
+      background-color: white;
+      margin: 20px auto;
+      padding: 15px;
+      width: 90%;
+    }
+
+    h2 {
+      border-bottom: 1px solid #3399ff;
+      padding-bottom: 5px;
+    }
+
+    .personal {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 10px;
+    }
+
+    .foto {
+      width: 200px;
+      height: 200px;
+      background-color: #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      padding: 5px;
+      text-align: left;
+    }
+
+    footer {
+      text-align: center;
+      margin: 20px 0;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .personal { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Andy Paul Garcia Baque</h1>
+  <p>Hoja de Vida - Ingeniería en Software</p>
+</header>
+
+<div class="contenedor">
+  <h2>Datos Personales</h2>
+  <div class="personal">
+    <img src="mi-foto.jpg" alt="Andy Paul Garcia" class="foto">
+    <div>
+      <p><strong>Cédula:</strong> 1315170918</p>
+      <p><strong>Dirección:</strong> Ciudad del Sol</p>
+      <p><strong>Teléfono:</strong> 0963778101</p>
+      <p><strong>Email:</strong> e1315170918@live.uleam.edu.ec</p>
+    </div>
+  </div>
+</div>
+
+<div class="contenedor">
+  <h2>Estudios Realizados</h2>
+  <ul>
+    <li>Colegio Unidad Educativa Israel — 2013-2023</li>
+    <li>Ingeniería en Software — Universidad Laica Eloy Alfaro de Manabí (ULEAM) — Actualmente cursando</li>
+  </ul>
+</div>
+
+<div class="contenedor">
+  <h2>Experiencia Laboral</h2>
+  <p>No registra experiencia laboral aún.</p>
+</div>
+
+<div class="contenedor">
+  <h2>Capacitaciones</h2>
+  <ul>
+    <li>Colegio Unidad Educativa Israel (2022-2023)</li>
+    <li>Ingeniería en Software — ULEAM</li>
+  </ul>
+</div>
+
+<div class="contenedor">
+  <h2>Referencias Personales</h2>
+  <table>
+    <tr>
+      <th>Nombre</th>
+      <th>Cargo / Relación</th>
+      <th>Teléfono</th>
+      <th>Email</th>
+    </tr>
+    <tr>
+      <td>Profesor Jimmy Cedeño</td>
+      <td>Profesor de Matemáticas</td>
+      <td>099-112-2334</td>
+      <td>jimmy.cedeno@hotmail.com</td>
+    </tr>
+    <tr>
+      <td>Robert Garcia</td>
+      <td>Estudiante ULEAM</td>
+      <td>098-223-3445</td>
+      <td>e1724724461@live.uleam.edu.ec</td>
+    </tr>
+    <tr>
+      <td>Profesor Johnny Mero</td>
+      <td>Profesor de Química</td>
+      <td>097-334-4556</td>
+      <td>johnny.mero@hotmail.com</td>
+    </tr>
+  </table>
+</div>
+
+<footer>
+  <p>© 2025 Andy Paul Garcia Baque</p>
+</footer>
+
+</body>
+</html>
+
